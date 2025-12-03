@@ -1,9 +1,9 @@
 # GAMMAS Project: An Inverse Boundary Value Problem for the PME 
 
-This folder contains the code for the paper:
+This folder contains the python code and the latex source code for the paper:
 
 **"[An Inverse Boundary Value Problem for the Porous Medium Equation - Theory and Numerical Methods]"**  
-submitted to the journal **GAMMAS**, [July 2025].
+submitted to the journal **GAMMAS**, [November 2025].
 
 ---
 
@@ -54,6 +54,9 @@ This folder has the structure
 |   ├── parallel_experiments_gamma.py             # main file for running the simulation regarding the porosity coefficient (Bayesian inversion)
 |   ├── Parallel_Gamma_Experiments.ipynb          # jupyter notebook for evaluating the Bayesian inversion results
 │   └── parallel_preparations_gamma.py            # additional script for testing different hyperparameters
+├── Manuscript/
+|   ├── LaTeX_Source_Files.zip                    # zip file containing the latex source code for the manuscript
+|   └── supplementary_material.pdf                # pdf containing the supplementary material
 ├── Pictures                                      # generated plots
 └── README.md                                     # This file
 
